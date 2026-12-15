@@ -6,6 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "cloudsweep"
 version = "0.1.0"
 description = "Find forgotten AWS resources that may be costing you money"
+readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
 dependencies = ["boto3>=1.34"]
