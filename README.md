@@ -32,8 +32,8 @@ The output above comes from a fake AWS account.
 You need Python 3.11 or newer.
 
 ```sh
-git clone https://github.com/MirayBozdogan/cloudsweep.git
-cd cloudsweep
+git clone https://github.com/MirayBozdogan/cloud-sweep.git
+cd cloud-sweep
 python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 ```
